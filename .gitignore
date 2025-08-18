@@ -1,0 +1,67 @@
+# ----------------------------
+# Python
+# ----------------------------
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+*.pyc
+*.pyo
+*.pyd
+
+# ----------------------------
+# Virtual environment
+# ----------------------------
+venv/
+.env/
+.venv/
+
+# ----------------------------
+# Flask / SQLAlchemy / Migrations
+# ----------------------------
+instance/
+*.db
+*.sqlite3
+migrations/versions/
+*.sqlite
+
+# ----------------------------
+# PyInstaller
+# ----------------------------
+dist/
+build/
+*.spec
+
+# ----------------------------
+# IDE / Editor
+# ----------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
+*.pot
+*.mo
+
+# ----------------------------
+# Coverage / Testing
+# ----------------------------
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+
+# ----------------------------
+# Environment / Config
+# ----------------------------
+.env
+.env.*
