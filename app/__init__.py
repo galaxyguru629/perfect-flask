@@ -6,7 +6,10 @@ from .routes import register_routes
 
 def create_app(config_name="development"):
     app = Flask(__name__)
-    env = os.environ.get("FLASK_ENV", config_name)  # default to dev
+    if config_name == "production":
+        env = config_name
+    else:
+        env = os.environ.get("FLASK_ENV", config_name)  # default to dev
     app.config.from_object(config_by_name[env])
     # Init extensions
     db.init_app(app)
