@@ -20,11 +20,11 @@ venv/
 # ----------------------------
 # Flask / SQLAlchemy / Migrations
 # ----------------------------
-instance/
-*.db
-*.sqlite3
-migrations/versions/
-*.sqlite
+# instance/
+# *.db
+# *.sqlite3
+# migrations/versions/
+# *.sqlite
 
 # ----------------------------
 # PyInstaller

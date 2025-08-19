@@ -10,6 +10,7 @@ def create_app(config_name="development"):
         env = config_name
     else:
         env = os.environ.get("FLASK_ENV", config_name)  # default to dev
+    print(env)
     app.config.from_object(config_by_name[env])
     # Init extensions
     db.init_app(app)
